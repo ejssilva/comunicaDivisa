@@ -1,0 +1,2 @@
+ALTER TABLE `notifications` MODIFY COLUMN `kind` enum('meeting_invite','meeting_update','meeting_reminder','chat_reminder') NOT NULL;--> statement-breakpoint
+ALTER TABLE `notifications` ADD `deliverAt` timestamp;

@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1787661638666,
+      "tag": "0000_lazy_the_hand",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1787661818371,
+      "tag": "0001_jazzy_blackheart",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1787662856687,
+      "tag": "0002_nosy_big_bertha",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1797601568222,
+      "tag": "0003_kind_rafael_vega",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1797601834453,
+      "tag": "0004_overrated_enchantress",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1797612458439,
+      "tag": "0005_happy_malcolm_colcord",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1797621605039,
+      "tag": "0006_moaning_cerise",
+      "breakpoints": true
+    }
+  ]
+}
